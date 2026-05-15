@@ -1,16 +1,31 @@
-## Hi there 👋
+# PrinceLabs 🚀
 
-<!--
-**PrinceLabsHQ/PrinceLabsHQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Android apps, AI-powered tools, and modern digital products.
 
-Here are some ideas to get you started:
+## 🌐 Website
+https://princelabs.in
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Products
+
+### LifeDiary
+A modern journaling app focused on simplicity and emotional reflection.
+
+### MergePDF
+Fast and lightweight PDF utility for Android users.
+
+### AI Notes
+AI-powered note summarizer and productivity companion.
+
+---
+
+## ⚡ Vision
+
+PrinceLabs is focused on building useful software experiences with clean design, simplicity, and AI integration.
+
+> SIMPLICITY THAT THINKS AHEAD.
+
+---
+
+## 📫 Contact
+
+hello@princelabs.in
